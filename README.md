@@ -93,3 +93,5 @@ The test suite verifies schema constraints, invoice reconciliation, date and mon
 ## AI audit
 
 See [ai_prompt_log.md](ai_prompt_log.md) for the initial AI prompt, implementation audit, and verification notes.
+
+**Live demo:** https://yuzu-schema-extractor.streamlit.app
